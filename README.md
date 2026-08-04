@@ -115,5 +115,7 @@ Dataset contains:
 ---
 
 # 📸 Dashboard Screenshots
+https://github.com/shubhamnevage99-tech/Amazon-Sales-Analysis-PowerBI/blob/main/amazon%20sales%20analysis%20dashboard.png
+
 
 
